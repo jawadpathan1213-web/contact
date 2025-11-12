@@ -1,0 +1,62 @@
+.links li {
+  font-weight: 600;
+  align-self: center;
+  cursor: pointer;
+}
+
+.links li:hover {
+  color: grey;
+}
+
+.links {
+    gap: 3vw;
+}
+
+.nav {
+    margin: 10px 5vw;
+
+}
+.for-mobile {
+  display: none;
+  justify-content: end;
+  flex-direction: column;
+}
+
+.mobile-links li{
+   padding: 5px;
+   font-size: 20px;
+   cursor: pointer;
+}
+
+.mobile-links {
+  position: fixed;
+  top: 40px;
+  right: 20px;
+}
+
+.menu {
+  text-align: end;
+  display: block;
+  position: fixed;
+  top: 20px;
+  right: 20px;
+}
+
+.menu i {
+  font-size: 25px;
+  cursor: pointer;
+}
+
+@media (max-width : 800px){
+  .for-mobile {
+    display: flex;
+  }
+  .links {
+    display: none;
+  }
+ 
+  .nav img {
+    height: 70px;
+  }
+
+}

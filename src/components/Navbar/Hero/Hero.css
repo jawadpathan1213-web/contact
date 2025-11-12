@@ -1,0 +1,213 @@
+.container {
+    width: 80vw;
+    margin: 5vh auto;
+}
+
+.container h1 {
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.container p {
+    font-weight: 500;
+    font-size: 16px;
+    color: #5A5959;
+    width: 70vw;
+}
+
+.sec {
+    width: 40vw;
+
+}
+
+.btn {
+    border: 1px solid black;
+    padding: 8px 5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease-in;
+    font-size: 15px;
+}
+.first-btn {
+    background-color: black;
+    width: 15vw;
+    color: white;
+}
+
+.second-btn {
+    background-color: black;
+    color: white;
+    width: 13vw;
+}
+
+.email-btn:hover {
+    background-color: black;
+    color: white;
+}
+
+.section {
+    width: 30vw;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+
+}
+
+.button-section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.input {
+    border: 1px solid black;
+    height: 40px;
+    width: 28.5vw;
+}
+
+.forms {
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    align-items: center;
+}
+
+.first-section {
+    margin-top: 50px;
+    display: flex;
+    text-align: start;
+    align-items: center;
+}
+
+.inp3 {
+    height: 100px;
+
+}
+
+.in {
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+.for-submit {
+  background: black;
+  color: white;
+  width: 15vw;
+  padding: 5px;
+  border-radius: 5px;
+  text-align: center;
+  align-self: flex-end;
+  font-size: 20px;
+  font-weight: 500;
+  margin-top: 20px;
+}
+
+.form{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    position: absolute;
+    top: -11px;
+    left: 15px;
+    background-color: white;
+    padding: 0px 5px;
+}
+.buttons {
+    display: flex;
+    flex-direction: row;
+}
+.container .img {
+    display: none;
+}
+
+@media (max-width: 1200px){
+   .btn {
+       width: 100%;
+   }
+
+   .second-section {
+    align-content: center;
+    align-self: center;
+   }
+
+   .button-section {
+    flex-direction: column;
+    gap: 20px;
+   }
+
+   .first-section {
+    text-align: center;
+   }
+
+   .container {
+      margin-top: 20px auto;
+      width: 90vw;
+    }
+    .buttons {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .sections {
+    justify-content: center;
+
+}
+
+}
+
+@media (max-width : 800px){
+    .container {
+        text-align: center;
+    }
+    .container p{
+        width: 80vw;
+        margin: 2px auto;
+    }
+   .container .img {
+    display: flex;
+    width: 60vh;
+    align-content: center;
+   }
+
+   .second-section {
+    display: none;
+   }
+   .btn {
+    width: 50vw;
+    min-width: 200px;
+    align-self: center;
+   }
+   .first-section {
+    width: 80vw;
+   }
+   .section {
+    width: 80vw;
+    text-align: center;
+   }
+   .buttons {
+    /* align-self: center; */
+   }
+   .input {
+    width: 45vw;
+    min-width: 180px;
+   }
+   .for-submit {
+    align-self: center;
+    min-width: 120px
+   }
+    .container h1 {
+    font-size: 30px;
+   }
+   .container p {
+    font-size: 14px;
+   }
+}
